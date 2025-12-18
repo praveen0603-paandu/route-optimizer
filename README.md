@@ -1,16 +1,45 @@
-# React + Vite
+# Route Optimization System 🚀
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A real-world route optimization web application inspired by Google Maps, built with **React** and **Vite**.  
+It calculates the **shortest path** between multiple Indian cities using **Dijkstra's algorithm** and visualizes the route on a **map-like SVG interface**.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🌟 Features
 
-## React Compiler
+- Interactive **source** and **destination** selection  
+- Calculates **shortest route** between selected cities  
+- Realistic **Indian cities** with approximate distances:  
+  - Hyderabad, Bengaluru, Chennai, Pune, Mumbai, Delhi  
+- **Dynamic SVG map visualization** with city nodes and route lines  
+- **Responsive UI** for desktop and tablet screens  
+- Resume-ready, professional project for GitHub portfolio
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🖥️ Demo
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+**Live Project (deployed online):**  
+[https://route-optimizer.vercel.app](https://route-optimizer.vercel.app)
+
+![Demo Screenshot](screenshot.png)  
+> *Add a screenshot of your app here for visual appeal.*
+
+---
+
+## 🛠️ Tech Stack
+
+- **Frontend:** React + Vite  
+- **Algorithm:** Dijkstra for shortest path  
+- **UI:** SVG map visualization + Custom CSS  
+- **Deployment:** Vercel / Netlify (optional)
+
+---
+
+## 💻 How to Run Locally
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/praveen0603-paandu/route-optimizer.git
+cd route-optimizer
