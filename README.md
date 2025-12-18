@@ -22,8 +22,7 @@ It calculates the **shortest path** between multiple Indian cities using **Dijks
 **Live Project (deployed online):**  
 [https://route-optimizer.vercel.app](https://route-optimizer.vercel.app)
 
-![Demo Screenshot](screenshot.png)  
-> *Add a screenshot of your app here for visual appeal.*
+
 
 ---
 
